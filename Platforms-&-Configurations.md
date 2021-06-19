@@ -27,3 +27,21 @@ When updating the .gdnlib file, the generated output name will be saved for this
 
 ## Visual Studio Platform
 When generating a Visual Studio project, the platform name must be a toolchain which is installed with Visual Studio.
+
+# Configurations
+Build configurations are defined by the following properties...
+
+## Name
+This is the name shown in the user interface for this configuration.
+
+## Enabled
+Defines if the configuration can be selected or not. So you can disable configurations that you do not want to support.
+
+## Arguments
+The arguments that will be added when the make file is called. Also all arguments can be used with the syntax _%argument%_, which will replace it with the value of that argument.
+
+## Defines
+These are the preprocessor symbols relevant for this platform. This is used when generating projects for IDEs. It does not affect the called make file.
+
+## Use Debug Libs
+Defines if the debug libraries are used or not. This is used when generating projects for IDEs. It does not affect the called make file.
